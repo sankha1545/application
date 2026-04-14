@@ -1,0 +1,41 @@
+@import 'tailwindcss';
+@import 'uniwind';
+
+@import 'heroui-native/styles';
+@source './node_modules/heroui-native/lib';
+
+@layer theme {
+  @variant light {
+    --background: oklch(0.995 0.004 95);
+    --foreground: oklch(0.28 0.02 85);
+    --muted: oklch(0.54 0.02 85);
+    --accent: oklch(0.83 0.16 88);
+    --accent-foreground: oklch(0.24 0.02 85);
+    --success: oklch(0.72 0.13 150);
+    --warning: oklch(0.84 0.16 88);
+    --danger: oklch(0.65 0.19 30);
+    --surface: oklch(0.995 0.002 90);
+    --surface-secondary: oklch(0.96 0.02 92);
+    --overlay: oklch(0.985 0.008 90);
+    --field-background: oklch(0.985 0.008 90);
+    --field-foreground: oklch(0.28 0.02 85);
+    --link: oklch(0.52 0.12 82);
+  }
+
+  @variant dark {
+    --background: oklch(0.19 0.015 85);
+    --foreground: oklch(0.95 0.01 90);
+    --muted: oklch(0.76 0.02 90);
+    --accent: oklch(0.8 0.15 88);
+    --accent-foreground: oklch(0.18 0.015 85);
+    --success: oklch(0.72 0.13 150);
+    --warning: oklch(0.8 0.15 88);
+    --danger: oklch(0.69 0.18 30);
+    --surface: oklch(0.24 0.02 85);
+    --surface-secondary: oklch(0.3 0.025 88);
+    --overlay: oklch(0.28 0.02 88);
+    --field-background: oklch(0.28 0.02 88);
+    --field-foreground: oklch(0.95 0.01 90);
+    --link: oklch(0.82 0.12 88);
+  }
+}
